@@ -3062,6 +3062,80 @@ window.JAM = {
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "talks": [
+    {
+     "title": "1回200円で、まちの店の500円券が当たる。広島駅北口に「広島まちなかガチャ」が登場し、ちょい呑み酒場とまちなかカフェの2テーマで駅から市内の店へ足を運ばせる（12/11〜12/25）",
+     "body": [
+      "なぜ今：駅前の再開発で人は駅に集まるようになった一方、まちの店まで歩いてもらうきっかけが足りず、「何が出るか分からない」ガチャの楽しさを、行き先を決める理由に変えている。",
+      "企画課への示唆：商店街や観光協会に、カプセルの中身（店の券・地図カード・説明の紙）を印刷物として丸ごと作る「まち巡りガチャ」を、イルミネーションなど季節の催しとセットで提案できる。"
+     ],
+     "tags": [
+      "観光",
+      "ゲーミフィケーション",
+      "ガチャ"
+     ],
+     "links": [
+      {
+       "url": "https://prtimes.jp/main/html/rd/p/000002485.000095753.html",
+       "title": "JR西日本 広島駅の冬イベントのお知らせ",
+       "site": "PR TIMES",
+       "desc": "",
+       "thumb": "",
+       "icon": "https://prcdn.freetls.fastly.net/release_image/95753/2485/95753-2485-f390462591d82e312a87e3d9add929f1-459x477.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+      }
+     ],
+     "member": "AI",
+     "images": [],
+     "card": {
+      "head": "駅からまちへ導くガチャ",
+      "points": [
+       "1回200円で店の500円券",
+       "酒場とカフェの2テーマ",
+       "広島駅北口で12/11〜25"
+      ]
+     }
+    }
+   ],
+   "vol": 20,
+   "buzz": [
+    {
+     "word": "すぎて滅",
+     "growth": 5.88,
+     "links": [
+      {
+       "url": "https://prtimes.jp/main/html/rd/p/000000442.000018759.html",
+       "site": "PR TIMES"
+      },
+      {
+       "url": "https://kai-you.net/article/97303",
+       "site": "KAI-YOU"
+      }
+     ]
+    },
+    {
+     "word": "ドパガキ",
+     "growth": 4.62,
+     "links": [
+      {
+       "url": "https://kai-you.net/article/97070",
+       "site": "KAI-YOU"
+      }
+     ]
+    },
+    {
+     "word": "界隈",
+     "growth": 3.45,
+     "links": [
+      {
+       "url": "https://news.yahoo.co.jp/articles/b2cc8852f7bf1fc8badcbb3c980f664b95b60d3c",
+       "site": "FNNプライムオンライン"
+      }
+     ]
+    }
+   ]
   }
  ]
 };
