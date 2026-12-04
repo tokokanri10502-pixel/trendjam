@@ -3071,12 +3071,16 @@ window.JAM = {
      "body": [
       "本当は「今年のクリスマス、はやめます！」フライングクリスマス！"
      ],
-     "tags": [],
+     "tags": [
+      "外食",
+      "広告",
+      "クリスマス"
+     ],
      "links": [
       {
        "url": "https://japan.kfc.co.jp/news_release/8204",
-       "title": "リンク先を見る",
-       "site": "japan.kfc.co.jp",
+       "title": "フライングクリスマスのお知らせ",
+       "site": "KFC",
        "desc": "",
        "thumb": "",
        "icon": ""
@@ -3084,19 +3088,30 @@ window.JAM = {
      ],
      "member": "K.M",
      "images": [],
-     "card": null
+     "card": {
+      "head": "クリスマスは「早めます」",
+      "points": [
+       "12/2〜18にお得なパック",
+       "4人に1人が12月第1週に",
+       "渋谷などで宣言広告を掲出"
+      ]
+     }
     },
     {
      "title": "日常のタスクを自律的に！",
      "body": [
       "パーソナルAIエージェントMuseに注目！"
      ],
-     "tags": [],
+     "tags": [
+      "AI",
+      "新サービス",
+      "AIエージェント"
+     ],
      "links": [
       {
        "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
-       "title": "リンク先を見る",
-       "site": "about.fb.com",
+       "title": "AIエージェント「Muse」の日本提供のお知らせ",
+       "site": "Meta",
        "desc": "",
        "thumb": "",
        "icon": "https://about.fb.com/ja/wp-content/uploads/sites/15/2026/10/2_Jolly_landscape.gif?w=1200"
@@ -3104,17 +3119,28 @@ window.JAM = {
      ],
      "member": "E.S",
      "images": [],
-     "card": null
+     "card": {
+      "head": "AIが代わりに動く「Muse」",
+      "points": [
+       "北米以外では日本が初提供",
+       "予約やメールを自律で代行",
+       "基本機能は無料で使える"
+      ]
+     }
     },
     {
      "title": "究極のウォークマンは65万円！不便益に需要あり！",
      "body": [],
-     "tags": [],
+     "tags": [
+      "家電",
+      "大人需要",
+      "不便益"
+     ],
      "links": [
       {
        "url": "https://www.sony.jp/walkman/products/NW-WM1ZM3/?srsltid=AY6E963-jS9O2R14tz1oJ0DOdPdh9TgiTiB9JMsRWUw5mPls9jgbnNOP",
-       "title": "リンク先を見る",
-       "site": "sony.jp",
+       "title": "ウォークマン NW-WM1ZM3 の商品ページ",
+       "site": "ソニー",
        "desc": "",
        "thumb": "",
        "icon": "https://sony.scene7.com/is/image/sonyglobalsolutions/NW-WM1ZM3?$S7Product$"
@@ -3122,19 +3148,30 @@ window.JAM = {
      ],
      "member": "I.M",
      "images": [],
-     "card": null
+     "card": {
+      "head": "最上位ウォークマンの新作",
+      "points": [
+       "高音質パーツを厳選",
+       "5.5型の大型タッチ画面",
+       "ハイレゾ再生で最大33時間"
+      ]
+     }
     },
     {
      "title": "今年のM-1は12/20！の前に、読むとさらに熱狂必至！",
      "body": [
       "『笑い神 M-1、その純情と狂気』 著中村計"
      ],
-     "tags": [],
+     "tags": [
+      "出版",
+      "エンタメ",
+      "M-1"
+     ],
      "links": [
       {
        "url": "https://prtimes.jp/main/html/rd/p/000001170.000043732.html",
-       "title": "リンク先を見る",
-       "site": "prtimes.jp",
+       "title": "『笑い神』文庫版の発売のお知らせ",
+       "site": "PR TIMES",
        "desc": "",
        "thumb": "",
        "icon": "https://prcdn.freetls.fastly.net/release_image/43732/1170/43732-1170-08280fa45f852910ce434023100ce43a-1650x2408.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
@@ -3142,7 +3179,14 @@ window.JAM = {
      ],
      "member": "M.O",
      "images": [],
-     "card": null
+     "card": {
+      "head": "M-1の熱狂を文庫で",
+      "points": [
+       "笑い飯を軸に最初の10年",
+       "ミルクボーイ編を新たに追加",
+       "文春文庫・1,320円"
+      ]
+     }
     },
     {
      "title": "1回200円で、まちの店の500円券が当たる。広島駅北口に「広島まちなかガチャ」が登場し、ちょい呑み酒場とまちなかカフェの2テーマで駅から市内の店へ足を運ばせる（12/11〜12/25）",
