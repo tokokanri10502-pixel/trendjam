@@ -3067,6 +3067,84 @@ window.JAM = {
    "date": "2026-12-04",
    "talks": [
     {
+     "title": "KFC「今年のクリスマスはやめます」広告",
+     "body": [
+      "本当は「今年のクリスマス、はやめます！」フライングクリスマス！"
+     ],
+     "tags": [],
+     "links": [
+      {
+       "url": "https://japan.kfc.co.jp/news_release/8204",
+       "title": "リンク先を見る",
+       "site": "japan.kfc.co.jp",
+       "desc": "",
+       "thumb": "",
+       "icon": ""
+      }
+     ],
+     "member": "K.M",
+     "images": [],
+     "card": null
+    },
+    {
+     "title": "日常のタスクを自律的に！",
+     "body": [
+      "パーソナルAIエージェントMuseに注目！"
+     ],
+     "tags": [],
+     "links": [
+      {
+       "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
+       "title": "リンク先を見る",
+       "site": "about.fb.com",
+       "desc": "",
+       "thumb": "",
+       "icon": "https://about.fb.com/ja/wp-content/uploads/sites/15/2026/10/2_Jolly_landscape.gif?w=1200"
+      }
+     ],
+     "member": "E.S",
+     "images": [],
+     "card": null
+    },
+    {
+     "title": "究極のウォークマンは65万円！不便益に需要あり！",
+     "body": [],
+     "tags": [],
+     "links": [
+      {
+       "url": "https://www.sony.jp/walkman/products/NW-WM1ZM3/?srsltid=AY6E963-jS9O2R14tz1oJ0DOdPdh9TgiTiB9JMsRWUw5mPls9jgbnNOP",
+       "title": "リンク先を見る",
+       "site": "sony.jp",
+       "desc": "",
+       "thumb": "",
+       "icon": "https://sony.scene7.com/is/image/sonyglobalsolutions/NW-WM1ZM3?$S7Product$"
+      }
+     ],
+     "member": "I.M",
+     "images": [],
+     "card": null
+    },
+    {
+     "title": "今年のM-1は12/20！の前に、読むとさらに熱狂必至！",
+     "body": [
+      "『笑い神 M-1、その純情と狂気』 著中村計"
+     ],
+     "tags": [],
+     "links": [
+      {
+       "url": "https://prtimes.jp/main/html/rd/p/000001170.000043732.html",
+       "title": "リンク先を見る",
+       "site": "prtimes.jp",
+       "desc": "",
+       "thumb": "",
+       "icon": "https://prcdn.freetls.fastly.net/release_image/43732/1170/43732-1170-08280fa45f852910ce434023100ce43a-1650x2408.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+      }
+     ],
+     "member": "M.O",
+     "images": [],
+     "card": null
+    },
+    {
      "title": "1回200円で、まちの店の500円券が当たる。広島駅北口に「広島まちなかガチャ」が登場し、ちょい呑み酒場とまちなかカフェの2テーマで駅から市内の店へ足を運ばせる（12/11〜12/25）",
      "body": [
       "なぜ今：駅前の再開発で人は駅に集まるようになった一方、まちの店まで歩いてもらうきっかけが足りず、「何が出るか分からない」ガチャの楽しさを、行き先を決める理由に変えている。",
